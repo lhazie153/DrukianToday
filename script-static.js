@@ -1,5 +1,3 @@
-// Drukains Today - Static Version for Netlify
-// This version uses mock data instead of API calls
 
 // Global variables
 let currentUser = null;
@@ -40,7 +38,7 @@ const mockData = {
         {
             id: 1,
             title: "Welcome to the New School Year!",
-            content: "Dear students, parents, and faculty,\\n\\nWelcome to another exciting school year! We are thrilled to have you all back and look forward to a year filled with learning, growth, and achievement.\\n\\nThis year, we have implemented several new programs and initiatives designed to enhance your educational experience. Please stay tuned for more updates and announcements.\\n\\nBest regards,\\nDr. Principal",
+            content: "Dear students, parents, and faculty,\\n\\nWelcome to another exciting school year! We are thrilled to have you all back and look forward to a year filled with learning, growth, and achievement.\\n\\nThis year, we have implemented several new programs and initiatives designed to enhance your educational experience. Please stay tuned for more updates and announcements.\\n\\nBest regards,\\nThe. Principal",
             post_type: "principal_note",
             grade_level: "all",
             author_id: 1,
@@ -56,7 +54,7 @@ const mockData = {
             grade_level: "all",
             author_id: 1,
             author_name: "System Administrator",
-            created_at: "2024-09-05T10:30:00Z",
+            created_at: "2024-05-09T10:30:00Z",
             votes: 8
         },
         {
@@ -67,7 +65,7 @@ const mockData = {
             grade_level: "all",
             author_id: 1,
             author_name: "System Administrator",
-            created_at: "2024-09-06T14:15:00Z",
+            created_at: "2024-06-09T14:15:00Z",
             votes: 5
         },
         {
@@ -78,7 +76,7 @@ const mockData = {
             grade_level: "all",
             author_id: 2,
             author_name: "Sarah Johnson",
-            created_at: "2024-09-04T16:45:00Z",
+            created_at: "2024-04-09T16:45:00Z",
             votes: 12
         },
         {
@@ -97,7 +95,7 @@ const mockData = {
         {
             id: 1,
             user_id: 3,
-            user_name: "Emma Wilson",
+            user_name: "Jane Doe",
             month: "September",
             year: 2024,
             total_votes: 25
